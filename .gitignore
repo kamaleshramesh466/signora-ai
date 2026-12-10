@@ -1,0 +1,36 @@
+# Environment
+.env
+.env.local
+.env.*.local
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+
+# AI Engine artifacts & raw datasets (do not commit large weights or user data)
+ai-engine/data/raw/
+ai-engine/data/processed/
+ai-engine/models/checkpoints/*.pt
+ai-engine/models/checkpoints/*.pth
+ai-engine/models/checkpoints/*.onnx
+!ai-engine/models/checkpoints/.gitkeep
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
